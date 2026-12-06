@@ -22,7 +22,7 @@ def main():
             # From here, we're going to walk the max steps in each direction and look for corresponding trees
             c_max = len(tree_map) - c - 1
             r_max = len(tree_map) - r - 1
-            dist_from_coord = 1 # Current steps away from our top-left coordinate
+            dist_from_coord = 1  # Current steps away from our top-left coordinate
             while dist_from_coord <= c_max and dist_from_coord <= r_max:
                 # Walk until we can't go any further right or down
                 print(f"Evaluating ({r}, {c + dist_from_coord}) = {tree_map[r][c + dist_from_coord]} "
