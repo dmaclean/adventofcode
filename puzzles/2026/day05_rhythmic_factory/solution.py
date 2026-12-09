@@ -1,5 +1,3 @@
-distinct_nums = set()
-
 def parse_input(full_input: str) -> list[str]:
     parts = full_input.split(" ")
     return [part.strip().replace("[", "").replace("]", "") for part in parts]
@@ -39,9 +37,6 @@ def process_op(screen: str, op: str) -> str:
 
 def determine_screens(ops: list[str], screen: str, presses_left: int, buttons_pressed: list[str]) -> list[str]:
     if presses_left == 0:
-        # if screen not in distinct_nums:
-        #     print(f"Got {screen} with buttons {buttons_pressed}")
-        #     distinct_nums.add(screen)
         return [screen]
 
     results = []
